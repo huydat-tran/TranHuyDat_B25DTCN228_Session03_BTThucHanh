@@ -7,15 +7,15 @@ CREATE TABLE Task(
 
 INSERT INTO Task (task_id, task_name, details, status)
 VALUES 
-(1, 'làm bài tập elearning', 'Làm bài tập session02 - Môn Cơ sở dữ liệu', 1),
-(2,'Tập thể dục 2h', 'Chống đẩy 100 cái, gập bụng 1000 cái, chạy 100km', 0);
+(9, 'làm bài tập elearning', 'Làm bài tập session02 - Môn Cơ sở dữ liệu', 1),
+(10,'Tập thể dục 2h', 'Chống đẩy 100 cái, gập bụng 1000 cái, chạy 100km', 0);
 
 UPDATE Task
 Set status = 0
-Where task_id = 1;
+Where task_id = 9;
 
 DELETE FROM Task
-WHERE task_id = 2;
+WHERE task_id = 10;
 
 SELECT * FROM Task;
 
